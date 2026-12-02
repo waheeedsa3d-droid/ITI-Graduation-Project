@@ -1,3 +1,13 @@
+## My Contribution
+
+This was a team project built during the ITI full-stack program. My part:
+
+- **Architecture:** Set up the 3-layer structure (API, BLL, DAL) with inward-only dependencies, DTOs and manager interfaces.
+- **Database design:** Mapped the 22-entity schema with EF Core Fluent API, including unique keys, check constraints, decimal precision and string-stored enums.
+- **Soft delete:** Implemented it on User, Factory, Listing and Order using global query filters and SaveChanges interception.
+- **Data layer:** Built the generic repository (open-generic DI registration) and the Unit of Work.
+- **Seeding:** Added seed data for roles, governorates and the category tree.
+- **Vertical slices:** Delivered Categories and Listings end-to-end (controller, manager, validator, mapping, repository, DbContext).
 # Fayed API
 
 Backend (ASP.NET Core Web API) for **Fayed** — a B2B marketplace for industrial surplus.
